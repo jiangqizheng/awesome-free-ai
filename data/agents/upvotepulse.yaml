@@ -13,7 +13,7 @@ requires:
   phone: null
 tags: [reddit, mcp, search, social-media]
 tos: ok
-data_use: UpvotePulse does not sell personal data or share personal data for cross-context behavioral advertising.
+data_use: null
 affiliation: none
 notes: Verified accounts only. Cache-first, with a global daily cap. Comment reads can exhaust credits before the request cap. No rollover. Renewal pauses after 60 inactive days until verified sign-in. Managed monitors cost extra. Submitted by UpvotePulse.
 status: unverified
